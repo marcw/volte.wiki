@@ -39,7 +39,7 @@ This should be left to the MUA implementation.
 
 All messages MUST be encoded in the `json-ld` format and included in the email body
 as a mime part with content-type `application/ld+json`. Mail messages which
-doesn't contain a `application/ls+json` mime part should be ignored by a Volte
+doesn't contain a `application/ld+json` mime part should be ignored by a Volte
 MUA. Messages should be compliant to [schema.org](https://schema.org) specifications.
 
 ### "Social media post" message
