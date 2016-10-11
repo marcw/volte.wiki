@@ -46,3 +46,5 @@ MUA. Messages should be compliant to [schema.org](https://schema.org) specificat
 
 @see https://schema.org/SocialMediaPosting
 
+When sending, the `author` key should be filled with the MUA knowledge about the user. 
+
