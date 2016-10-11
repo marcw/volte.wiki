@@ -10,6 +10,11 @@ The aim of the project is to test whether it is possible to build the common UX 
 
 Because, like it or hate it, email is a damn good decentralized technology. The problem is that it hasn't really evolved in since the 1970s. It is still used mainly as a human communication protocol to exchange text. But we are in the semantic age of the internet and we can now try to play with that on top of the email to send machine-readable messages.
 
+## Ideas
+
+- Usernames can be exchanged with something similar to snapchat (the ghost face + qrcode-like)
+- We have to think how encryption could be implemented. GPG verification + private/public key encryption could be implemented.
+
 ## IMAP Management
 
 ### MUA configuration (draft)
