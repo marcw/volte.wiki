@@ -4,7 +4,7 @@ Volte is a different take on email.
 
 ## Aim of the project
 
-The aim of the project is to test whether it is possible to built the common UX of a social network on top of the internet email infrastructure.
+The aim of the project is to test whether it is possible to build the common UX of a social network on top of the internet email infrastructure.
 
 ## Why?
 
