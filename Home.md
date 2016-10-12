@@ -35,6 +35,7 @@ This organization MUST be used by all MUA implementations:
 + Sent <-- Sent messages by the logged-in user of the MUA
 + Draft <-- Draft messages
 + Trash <-- Trashed messages
++ Archived <-- Archived messages (old messages, non-favorited) ???
 
 ### Auto-deletion of old messages (draft)
 
